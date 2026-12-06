@@ -1,0 +1,6 @@
+{
+  "name": "Aim Elzin",
+  "description": "AI & Physics ball trajectory predictor and overlay for 8 Ball Pool with cushion reflections, bank shots, and live screen analysis.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
